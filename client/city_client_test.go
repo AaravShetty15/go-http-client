@@ -1,12 +1,12 @@
 package client
 
 import (
-	"io"
-	"net/http"
-	"strings"
-	"testing"
+	"io"  // used to read http response body
+	"net/http"  // used to create a normal http client
+	"strings"  // used to compare response body
+	"testing"  // standard testing framework
 
-	"github.com/therewardstore/httpmatter"
+	"github.com/therewardstore/httpmatter"  // intercepts http calls and returns fixture based responses
 )
 func TestGetCitySuccess(t *testing.T) {
 	// Initialize httpmatter with repo root as base dir
