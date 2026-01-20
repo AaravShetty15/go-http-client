@@ -1,3 +1,6 @@
+[![Go CI](https://github.com/AaravShetty15/go-http-client/actions/workflows/ci.yml/badge.svg)](https://github.com/AaravShetty15/go-http-client/actions/workflows/ci.yml)
+
+
 # Go HTTP Client with Mocked Tests
 
 ## Overview
